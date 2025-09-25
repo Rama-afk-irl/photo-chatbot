@@ -1,0 +1,10 @@
+streamlit
+streamlit-webrtc
+opencv-python
+deepface
+google-generativeai
+python-dotenv
+tensorflow
+tf-keras
+numpy<2.3.0
+av
